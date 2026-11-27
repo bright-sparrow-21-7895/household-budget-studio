@@ -136,3 +136,11 @@ a { color: var(--accent-dark); }
   .panel { padding: 18px 16px; }
   .donut { margin: 0 auto; }
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
