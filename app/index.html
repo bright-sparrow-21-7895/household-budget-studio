@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Budget — a household budget that adds up</title>
+<meta name="description" content="Record income and spending, set a limit per category, watch the month fill up, and plan savings goals. A working household budget site that runs entirely in your browser.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">
+    <span class="brand-mark">H</span>
+    <span class="brand-text">Hearth <strong>Budget</strong></span>
+  </a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#/" data-nav="home">This month</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/tools" data-nav="tools">Tools</a>
+    <a href="#/guide" data-nav="guide">Guide</a>
+  </nav>
+</header>
+
+<main id="view" class="view"></main>
+
+<footer class="site-foot">
+  <p>Hearth Budget runs entirely in your browser: your entries are stored on this device only
+  (localStorage) and never leave it. The site opens with one fictional household's November 2026
+  as sample data — delete it any time from the Transactions page and start with your own.</p>
+  <p class="foot-small">Hearth Budget — an original, self-contained budgeting site. Figures in dollars.</p>
+</footer>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
